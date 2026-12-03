@@ -1,0 +1,2 @@
+plain: value="abc" isContentEditable=false
+ce: value="abc" isContentEditable=true

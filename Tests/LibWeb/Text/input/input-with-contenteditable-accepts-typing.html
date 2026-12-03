@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<input id="plain" type="text">
+<input id="ce" type="text" contenteditable="true">
+<script src="include.js"></script>
+<script>
+test(() => {
+    for (const id of ["plain", "ce"]) {
+        const input = document.getElementById(id);
+        input.focus();
+        internals.sendText(input, "abc");
+        println(`${id}: value="${input.value}" isContentEditable=${input.isContentEditable}`);
+    }
+});
+</script>
